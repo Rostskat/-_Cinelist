@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Проєкт_Cinelist</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header_container">
+      <a href="#" class="logo header_logo">Cine<span>List</span></a>
+    <nav class="header_nav">
+    <ul class="header_nav-ul">
+      <li class="header_nav-li">
+        <a href="#">Каталог</a>
+      </li>
+      <li class="header_nav-li">
+        <a href="#">Топ 10</a>
+      </li>
+      <li class="header_nav-li">
+        <a href="#">Про проєкт</a>
+      </li>
+      <li class="header_nav-li">
+        <a href="#">Контакти</a>
+      </li>
+    </ul>
+    </nav>
+  </div>
+  </header>
+  <main class="main">
+    <section class="hero">
+      <div class="container hero_container">
+        <button class="hero_cta">🎬 Мій особистий список</button>
+        <h1 class="hero_title">Каталог <span>улюблених</span> фільмів</h1>
+        <p class="hero_description">
+          Колекція фільмів які варто подивитись. Фільтруй за
+          жанром, переглядай деталі.
+        </p>
+      </div>
+    </section>
+    <section class="catalog">
+      <div class="container catalog_container">
+        <h2 class="catalog_title">Каталог</h2>
+        <ul class="catalog_filter-list">
+        <li class="catalog_filter-item">
+          <button class="catalog_filter-btn">Всі</button>
+        </li>
+        <li class="catalog_filter-item">
+          <button class="catalog_filter-btn">Бойовик</button>
+        </li>
+        <li class="catalog_filter-item">
+          <button class="catalog_filter-btn">Драма</button>
+        </li>
+        <li class="catalog_filter-item">
+          <button class="catalog_filter-btn">Фантастика</button>
+        </li>
+        <li class="catalog_filter-item">
+          <button class="catalog_filter-btn">Комедія</button>
+        </li>
+        <li class="catalog_filter-item">
+          <button class="catalog_filter-btn">Жахи</button>
+        </li>
+        <li class="catalog_filter-item">
+          <button class="catalog_filter-btn">Анімація</button>
+        </li>        
+      </ul>
+       <ul class="catalog_movie-list">
+        <li>
+          <button class="catalog_movie-card movie-card" onclick="openModal()">
+            <div class="card_img-wrapper">
+              <img src="./Assets/Harry_Potter_and_the_Philosopher's_Stone.jpg" alt="Фільм" class="card_img"/>
+              <span class="card_img-rating">★ 9.0</span>
+              <div class="card_img-overlay">
+                <span>Детальніше</span>
+              </div>
+            </div>
+            <div class="card_info">
+            <span class="card_info-tag">Фантастика</span>
+            <h3 class="card_info-name">Назва фільму 1</h3>
+            <span class="card_info-year">2023</span>
+            </div>
+          </button>
+        </li>
+        <li>
+          <button class="catalog_movie-card movie-card" onclick="openModal()">
+            <div class="card_img-wrapper">
+              <img src="./Assets/Pobeg_iz_Shoushenka.jpg" alt="Фільм" class="card_img"/>
+              <span class="card_img-rating">★ 8.5</span>
+              <div class="card_img-overlay">
+                <span>Детальніше</span>
+              </div>
+            </div>
+            <div class="card_info">
+            <span class="card_info-tag">Драма</span>
+            <h3 class="card_info-name">Назва фільму 2</h3>
+            <span class="card_info-year">2022</span>
+            </div>
+          </button>
+        </li>
+        <li>
+          <button class="catalog_movie-card movie-card" onclick="openModal()">
+            <div class="card_img-wrapper">
+              <img src="./Assets/1+1.jpg" alt="Фільм" class="card_img"/>
+              <span class="card_img-rating">★ 7.8</span>
+              <div class="card_img-overlay">
+                <span>Детальніше</span>
+              </div>
+            </div>
+            <div class="card_info">
+            <span class="card_info-tag">Комедія</span>
+            <h3 class="card_info-name">Назва фільму 3</h3>
+            <span class="card_info-year">2021</span>
+            </div>
+          </button>
+        </li>
+        <li>
+          <button class="catalog_movie-card movie-card" onclick="openModal()">
+            <div class="card_img-wrapper">
+              <img src="./Assets/Forsazh_9.jpg" alt="Фільм" class="card_img"/>
+              <span class="card_img-rating">★ 8.9</span>
+              <div class="card_img-overlay">
+                <span>Детальніше</span>
+              </div>
+            </div>
+            <div class="card_info">
+            <span class="card_info-tag">Бойовик</span>
+            <h3 class="card_info-name">Назва фільму 4</h3>
+            <span class="card_info-year">2020</span>
+            </div>
+          </button>
+        </li>
+        <li>
+          <button class="catalog_movie-card movie-card" onclick="openModal()">
+            <div class="card_img-wrapper">
+              <img src="./Assets/Potik.jpg" alt="Фільм" class="card_img"/>
+              <span class="card_img-rating">★ 7.2</span>
+              <div class="card_img-overlay">
+                <span>Детальніше</span>
+              </div>
+            </div>
+            <div class="card_info">
+            <span class="card_info-tag">Анімація</span>
+            <h3 class="card_info-name">Назва фільму 5</h3>
+            <span class="card_info-year">2023</span>
+            </div>
+          </button>
+        </li>
+        <li>
+          <button class="catalog_movie-card movie-card" onclick="openModal()">
+            <div class="card_img-wrapper">
+              <img src="./Assets/Punkt_pryznachennya.jpg" alt="Фільм" class="card_img"/>
+              <span class="card_img-rating">★ 8.1</span>
+              <div class="card_img-overlay">
+                <span>Детальніше</span>
+              </div>
+            </div>
+            <div class="card_info">
+            <span class="card_info-tag">Жахи</span>
+            <h3 class="card_info-name">Назва фільму 6</h3>
+            <span class="card_info-year">2019</span>
+            </div>
+          </button>
+        </li>
+       </ul>
+        </div>
+    </section>
+  </main>
+          <div class="backdrop" id="backdrop" onclick="closeModalOutside(event)">
+  <div class="modal" id="modal">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <div class="modal-inner">
+      <div class="modal-poster">
+        <p>?</p>
+      </div>
+      <div class="modal-info">
+        <div class="modal-genre">Жанр: --</div>
+        <h2 class="modal-title">Повна назва фільму</h2>
+        <div class="modal-meta">
+          <span>⏱ --</span>
+          <span>📅 --</span>
+          <span>★ --</span>
+        </div>
+        <p class="modal-description">
+          Детальний опис фільму. Коротко про сюжет, атмосферу та головних героїв.
+          Достатньо 3–4 речень щоб дати уявлення про фільм без спойлерів.
+        </p>
+        <div class="modal-label">У головних ролях</div>
+        <div class="modal-cast">Актор 1, Актор 2, Актор 3</div>
+        <div class="modal-label">Моя рецензія</div>
+        <div class="modal-review">
+          "Один з найкращих фільмів що я бачив. Особливо вразила візуальна складова
+          та гра акторів. Рекомендую всім хто любить якісне кіно."
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+  <footer class="footer">
+    <section class="about_us">
+      <div class="container about_us_container">
+        <h2 class="about_us_title">Про нас</h2>
+        <ul class="about_us_list">
+          <li class="about_us_item">
+            <a href="#" class="logo footer_logo">Cine<span>List</span></a>
+            <p class="about_us_description">Особистий каталог улюблених фільмів. Зроблено з ❤️ на курсі Frontend.</p>
+          </li>
+          <li class="about_us_item">
+            <h4 class="about_us_nav_title">Навігація</h4>
+            <nav class="about_us_nav">
+            <ul class="about_us_nav-ul">
+              <li class="about_us_nav-li"><a href="">Каталог</a></li>
+              <li class="about_us_nav-li"><a href="">Топ 10</a></li>
+              <li class="about_us_nav-li"><a href="">Про проєкт</a></li>
+            </ul>
+            </nav>
+          </li>
+          <li class="about_us_item">
+            <h4 class="about_us_social_title">Контакти</h4>
+            <ul class="about_us_social-ul">
+              <li class="about_us_social-li"><a class="about_us_social_link">📘</a></li>
+              <li class="about_us_social-li"><a class="about_us_social_link">📸</a></li>
+              <li class="about_us_social-li"><a class="about_us_social_link">🐙</a></li>
+              <li class="about_us_social-li"><a class="about_us_social_link">💼</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+      <div class="about_us_end_container">
+      <address class="about_us_end">© 2025 CineList · Мій Frontend-проєкт</address>
+      </div>
+    </section>
+  </footer>
+  <script src="./script.js"></script> 
+</body>
+</html>
